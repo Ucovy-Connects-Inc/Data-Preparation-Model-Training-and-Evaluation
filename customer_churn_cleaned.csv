@@ -1,0 +1,299 @@
+customer_id,age,gender,tenure_months,contract_type,internet_service,payment_method,monthly_charges,total_charges,support_tickets,late_payments,streaming_services,paperless_billing,churn,avg_charge_per_month,is_month_to_month,has_support_issue,payment_risk_flag
+CUST-10000,45.0,Female,27.0,Month-to-month,Fiber optic,Electronic check,89.66,2508.82,2,1.0,1,No,1,92.91925925925926,1,1,0
+CUST-10001,37.0,Female,23.0,One year,DSL,Mailed check,34.76,609.97,1,2.5,1,Yes,0,26.520434782608696,0,1,1
+CUST-10002,47.0,Male,17.0,Two year,Fiber optic,Bank transfer,82.59,1507.85,2,0.0,0,Yes,0,88.6970588235294,0,1,0
+CUST-10003,57.0,Male,8.0,One year,Fiber optic,Bank transfer,69.45,680.37,2,1.0,1,Yes,0,85.04625,0,1,0
+CUST-10004,36.0,Female,14.0,One year,DSL,Bank transfer,117.76,1621.44,0,0.0,0,Yes,0,115.81714285714285,0,0,0
+CUST-10005,36.0,Female,72.0,Month-to-month,DSL,Electronic check,66.13,4527.08,5,2.0,1,Yes,0,62.87611111111111,1,1,1
+CUST-10006,58.0,Other,39.0,One year,DSL,Electronic check,72.71,2803.17,0,0.0,0,Yes,0,71.87615384615385,0,0,0
+CUST-10007,48.0,Male,71.0,Month-to-month,Fiber optic,Mailed check,73.91,5559.54125,0,0.0,1,Yes,1,78.30339788732395,1,0,0
+CUST-10008,33.0,Male,17.0,Month-to-month,Fiber optic,Electronic check,88.96,1421.37,2,2.0,1,No,1,83.61,1,1,1
+CUST-10009,46.0,Female,11.0,Month-to-month,DSL,Electronic check,107.29,1133.82,2,0.0,1,Yes,1,103.07454545454544,1,1,0
+CUST-10010,33.0,Male,27.0,Month-to-month,DSL,Electronic check,56.3,1657.82,1,1.0,0,Yes,0,61.40074074074074,1,1,0
+CUST-10011,33.0,Female,14.0,Month-to-month,DSL,Electronic check,74.28,1099.76,0,2.0,0,No,1,78.55428571428571,1,0,1
+CUST-10012,42.0,Female,31.0,Month-to-month,Fiber optic,Mailed check,71.67,2138.56,1,1.0,1,Yes,0,68.9858064516129,1,1,0
+CUST-10013,18.0,Male,6.0,One year,DSL,Electronic check,40.96,101.98,0,0.0,0,Yes,0,16.996666666666666,0,0,0
+CUST-10014,18.0,Female,4.0,Month-to-month,Fiber optic,Bank transfer,74.54,268.73,2,1.0,0,No,1,67.1825,1,1,0
+CUST-10015,32.0,Female,34.0,One year,Fiber optic,Bank transfer,87.19,2945.25,1,2.0,0,No,0,86.625,0,1,1
+CUST-10016,27.0,Male,72.0,Month-to-month,No,Credit card,32.56,2388.98,2,0.0,1,No,0,33.180277777777775,1,1,0
+CUST-10017,43.0,Female,35.0,Month-to-month,Fiber optic,Electronic check,72.77,2498.77,0,0.0,1,No,1,71.39342857142857,1,0,0
+CUST-10018,28.0,Female,38.0,Month-to-month,No,Electronic check,18.0,730.03,2,0.0,1,No,0,19.211315789473684,1,1,0
+CUST-10019,22.0,Female,28.0,Month-to-month,Fiber optic,Electronic check,86.17,2586.92,0,0.0,0,No,1,92.39,1,0,0
+CUST-10020,57.0,Male,30.0,Month-to-month,Fiber optic,Bank transfer,54.9,1720.4,2,0.0,0,Yes,0,57.34666666666667,1,1,0
+CUST-10021,36.0,Female,7.0,Month-to-month,DSL,Bank transfer,86.72,602.71,1,1.0,1,Yes,0,86.10142857142857,1,1,0
+CUST-10022,40.0,Male,14.0,Month-to-month,No,Electronic check,43.81,596.86,1,2.0,1,Yes,1,42.63285714285714,1,1,1
+CUST-10023,40.0,Male,58.0,Two year,DSL,Credit card,37.93,2167.84,1,0.0,0,Yes,0,37.37655172413793,0,1,0
+CUST-10024,32.0,Female,21.0,Month-to-month,DSL,Electronic check,63.2,1433.46,1,1.0,1,No,1,68.26,1,1,0
+CUST-10025,40.0,Male,57.0,One year,DSL,Bank transfer,53.45,2990.19,0,0.0,0,Yes,0,52.45947368421053,0,0,0
+CUST-10026,25.0,Male,29.0,Month-to-month,DSL,Bank transfer,77.02,2237.65,1,2.0,1,Yes,0,77.16034482758621,1,1,1
+CUST-10027,44.0,Female,30.0,One year,DSL,Credit card,99.49,2989.31,1,0.0,0,Yes,1,99.64366666666666,0,1,0
+CUST-10028,32.0,Female,21.0,One year,Fiber optic,Bank transfer,46.75,936.59,1,1.0,1,No,0,44.59952380952381,0,1,0
+CUST-10029,35.0,Female,42.0,One year,DSL,Credit card,72.53,2922.74,0,2.5,1,Yes,0,69.58904761904762,0,0,1
+CUST-10030,32.0,Female,49.0,Month-to-month,Fiber optic,Electronic check,73.91,4168.59,0,0.0,1,No,0,85.07326530612245,1,0,0
+CUST-10031,61.0,Male,14.0,Month-to-month,No,Credit card,56.77,789.29,1,1.0,0,Yes,1,56.37785714285714,1,1,0
+CUST-10032,39.0,Male,8.0,Month-to-month,No,Electronic check,46.69,418.54,1,1.0,1,Yes,0,52.3175,1,1,0
+CUST-10033,26.0,Male,4.0,Two year,Fiber optic,Credit card,71.46,237.82,1,0.0,0,Yes,0,59.455,0,1,0
+CUST-10034,49.0,Female,37.0,Two year,DSL,Bank transfer,62.98,2440.13,2,2.5,0,Yes,0,65.94945945945946,0,1,1
+CUST-10035,24.0,Female,34.0,Two year,No,Credit card,24.49,753.75,1,2.0,1,No,0,22.169117647058822,0,1,1
+CUST-10036,42.0,Female,72.0,Month-to-month,Fiber optic,Mailed check,111.67,5559.54125,4,1.0,1,No,1,77.21585069444444,1,1,0
+CUST-10037,18.0,Female,28.0,One year,DSL,Bank transfer,70.47,1815.87,0,1.0,1,No,0,64.85249999999999,0,0,0
+CUST-10038,23.0,Male,24.0,Two year,No,Mailed check,83.83,2051.05,2,0.0,1,Yes,1,85.46041666666667,0,1,0
+CUST-10039,41.0,Female,32.0,Month-to-month,Fiber optic,Bank transfer,86.67,2816.23,0,0.0,0,Yes,0,88.0071875,1,0,0
+CUST-10040,48.0,Male,33.0,Month-to-month,DSL,Electronic check,54.42,1724.26,0,0.0,0,No,0,52.25030303030303,1,0,0
+CUST-10041,41.0,Female,23.0,One year,Fiber optic,Electronic check,54.7,1296.3,0,0.0,0,No,0,56.36086956521739,0,0,0
+CUST-10042,38.0,Male,14.0,One year,No,Electronic check,18.0,367.16,2,0.0,1,Yes,0,26.225714285714286,0,1,0
+CUST-10043,35.0,Female,27.0,Two year,No,Electronic check,18.0,286.49,1,0.0,1,Yes,0,10.610740740740741,0,1,0
+CUST-10044,21.0,Male,27.0,Month-to-month,No,Credit card,47.88,1290.13,0,2.0,1,No,0,47.7825925925926,1,0,1
+CUST-10045,30.0,Male,26.0,One year,Fiber optic,Electronic check,99.19,2354.55,3,0.0,0,Yes,0,90.5596153846154,0,1,0
+CUST-10046,33.0,Male,45.0,Month-to-month,No,Credit card,18.0,723.09,3,1.0,0,Yes,0,16.06866666666667,1,1,0
+CUST-10047,52.0,Female,26.0,Month-to-month,DSL,Electronic check,89.69,2478.56,1,2.0,1,Yes,1,95.32923076923076,1,1,1
+CUST-10048,43.0,Female,8.0,Month-to-month,Fiber optic,Electronic check,77.37,566.6,0,0.0,0,Yes,1,70.825,1,0,0
+CUST-10049,18.0,Male,16.0,One year,DSL,Credit card,73.23,1066.03,0,1.0,1,No,0,66.626875,0,0,0
+CUST-10050,43.0,Male,23.0,One year,Fiber optic,Bank transfer,123.47,2822.0,0,2.0,1,No,1,122.69565217391305,0,0,1
+CUST-10051,34.0,Female,27.0,Month-to-month,DSL,Mailed check,89.73,2608.82,2,0.0,1,Yes,1,96.62296296296297,1,1,0
+CUST-10052,31.0,Male,38.0,Month-to-month,Fiber optic,Bank transfer,82.09,2954.57,0,0.0,0,Yes,0,77.75184210526317,1,0,0
+CUST-10053,46.0,Female,27.0,Two year,Fiber optic,Bank transfer,68.39,1751.91,5,1.0,0,Yes,0,64.88555555555556,0,1,0
+CUST-10054,51.0,Female,4.0,Month-to-month,Fiber optic,Electronic check,40.66,297.41,1,1.0,0,Yes,1,74.3525,1,1,0
+CUST-10055,50.0,Male,9.0,One year,DSL,Credit card,54.18,654.81,0,2.0,0,Yes,0,72.75666666666666,0,0,1
+CUST-10056,29.0,Male,39.0,Month-to-month,Fiber optic,Credit card,83.36,3241.73,0,1.0,0,Yes,0,83.12128205128205,1,0,0
+CUST-10057,35.0,Other,22.0,Month-to-month,DSL,Bank transfer,48.28,950.65,2,0.0,1,Yes,0,43.211363636363636,1,1,0
+CUST-10058,43.0,Male,29.0,Month-to-month,Fiber optic,Electronic check,85.11,2656.82,0,1.0,1,Yes,1,91.6144827586207,1,0,0
+CUST-10059,51.0,Male,20.0,Month-to-month,Fiber optic,Bank transfer,89.69,1937.3,2,0.0,0,Yes,1,96.865,1,1,0
+CUST-10060,33.0,Female,16.0,One year,DSL,Electronic check,65.05,1874.68,1,0.0,0,Yes,1,117.1675,0,1,0
+CUST-10061,37.0,Female,21.0,Month-to-month,DSL,Electronic check,55.7,1096.58,2,0.0,0,Yes,1,52.21809523809524,1,1,0
+CUST-10062,26.0,Other,29.0,Month-to-month,Fiber optic,Electronic check,91.71,2655.18,2,0.0,0,Yes,1,91.55793103448275,1,1,0
+CUST-10063,25.0,Female,26.0,Two year,DSL,Mailed check,79.72,2058.29,0,1.0,1,No,0,79.16499999999999,0,0,0
+CUST-10064,49.0,Male,49.0,Month-to-month,No,Electronic check,18.01,912.27,0,1.0,0,Yes,0,18.617755102040817,1,0,0
+CUST-10065,55.0,Male,7.0,Month-to-month,DSL,Bank transfer,101.04,837.87,0,1.0,0,Yes,0,119.69571428571429,1,0,0
+CUST-10066,38.0,Female,8.0,Two year,Fiber optic,Bank transfer,85.83,765.79,1,2.0,0,No,1,95.72375,0,1,1
+CUST-10067,51.0,Female,22.0,One year,Fiber optic,Mailed check,88.41,1848.06,0,2.5,1,No,0,84.00272727272727,0,0,1
+CUST-10068,43.0,Male,38.0,Month-to-month,No,Electronic check,57.58,2311.92,2,1.0,1,Yes,1,60.84,1,1,0
+CUST-10069,31.0,Female,44.0,Two year,Fiber optic,Mailed check,93.13,4125.9,2,0.0,0,No,0,93.77045454545454,0,1,0
+CUST-10070,43.0,Male,17.0,One year,No,Credit card,62.97,1132.33,0,1.0,1,Yes,1,66.60764705882353,0,0,0
+CUST-10071,57.0,Female,1.0,Month-to-month,DSL,Electronic check,76.32,208.31,2,2.5,1,Yes,1,208.31,1,1,1
+CUST-10072,39.0,Male,17.0,Month-to-month,No,Credit card,28.53,384.97,1,0.0,1,Yes,0,22.64529411764706,1,1,0
+CUST-10073,58.0,Male,34.0,One year,DSL,Bank transfer,77.95,2647.08,0,0.0,0,No,0,77.85529411764706,0,0,0
+CUST-10074,18.0,Male,26.0,One year,No,Mailed check,18.0,420.17,1,0.0,1,No,0,16.160384615384615,0,1,0
+CUST-10075,49.0,Male,39.0,Month-to-month,Fiber optic,Bank transfer,90.39,3384.1,0,0.0,1,Yes,0,86.77179487179487,1,0,0
+CUST-10076,40.0,Male,56.0,Two year,DSL,Mailed check,69.27,3910.32,4,0.0,1,Yes,0,69.82714285714286,0,1,0
+CUST-10077,35.0,Female,23.0,Month-to-month,Fiber optic,Credit card,83.42,2144.7,1,1.0,1,Yes,1,93.24782608695651,1,1,0
+CUST-10078,40.0,Female,19.0,Month-to-month,Fiber optic,Credit card,85.17,1452.62,5,0.0,1,Yes,0,76.4536842105263,1,1,0
+CUST-10079,18.0,Female,13.0,Month-to-month,DSL,Mailed check,28.6,368.89,1,1.0,0,Yes,1,28.376153846153844,1,1,0
+CUST-10080,36.0,Female,8.0,Month-to-month,No,Electronic check,29.93,297.09,0,0.0,1,No,0,37.13625,1,0,0
+CUST-10081,43.0,Male,6.0,One year,No,Bank transfer,44.04,275.32,2,2.0,1,No,0,45.88666666666666,0,1,1
+CUST-10082,57.0,Male,15.0,Month-to-month,DSL,Credit card,73.52,1092.62,5,0.0,1,No,0,72.84133333333332,1,1,0
+CUST-10083,33.0,Female,51.0,One year,Fiber optic,Electronic check,65.39,3217.96,0,2.0,1,No,0,63.09725490196079,0,0,1
+CUST-10084,29.0,Male,41.0,One year,Fiber optic,Bank transfer,115.85,4770.8,2,2.0,1,Yes,0,116.3609756097561,0,1,1
+CUST-10085,33.0,Female,18.0,Two year,DSL,Bank transfer,50.94,848.81,2,2.0,1,No,0,47.15611111111111,0,1,1
+CUST-10086,50.0,Male,72.0,Month-to-month,Fiber optic,Bank transfer,109.33,5559.54125,2,0.0,0,Yes,0,77.21585069444444,1,1,0
+CUST-10087,43.0,Female,16.0,Two year,Fiber optic,Electronic check,97.4,1665.91,0,1.0,1,Yes,0,104.119375,0,0,0
+CUST-10088,33.0,Male,60.0,Month-to-month,Fiber optic,Electronic check,73.78,4513.05,0,0.0,1,Yes,0,75.2175,1,0,0
+CUST-10089,45.0,Female,69.0,Two year,Fiber optic,Credit card,127.06,5559.54125,2,2.5,1,Yes,1,80.5730615942029,0,1,1
+CUST-10090,40.0,Female,36.0,Month-to-month,Fiber optic,Electronic check,73.91,2243.26,1,1.0,1,Yes,0,62.31277777777778,1,1,0
+CUST-10091,51.0,Other,15.0,Month-to-month,Fiber optic,Electronic check,108.22,1719.99,1,2.5,0,Yes,1,114.666,1,1,1
+CUST-10092,31.0,Male,20.0,One year,Fiber optic,Credit card,110.01,2220.39,1,1.0,1,No,0,111.0195,0,1,0
+CUST-10093,35.0,Female,30.0,Month-to-month,Fiber optic,Electronic check,73.25,2278.86,1,1.0,0,Yes,1,75.962,1,1,0
+CUST-10094,34.0,Female,8.0,Month-to-month,No,Credit card,72.63,554.27,2,1.0,1,Yes,0,69.28375,1,1,0
+CUST-10095,40.0,Female,12.0,One year,Fiber optic,Mailed check,82.5,1108.08,0,1.0,1,No,0,92.33999999999999,0,0,0
+CUST-10096,43.0,Female,11.0,One year,Fiber optic,Electronic check,94.35,1066.72,3,1.0,1,Yes,0,96.97454545454546,0,1,0
+CUST-10097,42.0,Female,38.0,One year,DSL,Credit card,75.73,2895.2,1,2.0,0,Yes,0,76.18947368421053,0,1,1
+CUST-10098,39.0,Male,56.0,One year,Fiber optic,Mailed check,85.05,4648.49,1,0.0,1,Yes,0,83.00874999999999,0,1,0
+CUST-10099,36.0,Female,42.0,Month-to-month,No,Mailed check,59.84,2539.11,3,1.0,0,Yes,1,60.455000000000005,1,1,0
+CUST-10100,22.0,Female,50.0,Month-to-month,DSL,Electronic check,87.46,4298.12,1,0.0,0,Yes,0,85.9624,1,1,0
+CUST-10101,34.0,Female,14.0,Month-to-month,Fiber optic,Bank transfer,49.53,635.97,1,1.0,0,Yes,0,45.42642857142857,1,1,0
+CUST-10102,35.0,Male,20.0,Month-to-month,Fiber optic,Electronic check,116.7,2260.62,1,2.0,0,Yes,0,113.03099999999999,1,1,1
+CUST-10103,29.0,Male,22.0,Two year,No,Mailed check,18.0,300.04,0,0.0,1,Yes,0,13.638181818181819,0,0,0
+CUST-10104,37.0,Female,36.0,One year,No,Credit card,64.72,2521.15,1,2.0,1,Yes,0,70.03194444444445,0,1,1
+CUST-10105,44.0,Female,16.0,Month-to-month,Fiber optic,Electronic check,112.79,1924.46,1,2.5,0,Yes,0,120.27875,1,1,1
+CUST-10106,62.0,Male,48.0,Month-to-month,DSL,Bank transfer,73.91,2380.83,0,1.0,1,Yes,0,49.600625,1,0,0
+CUST-10107,41.0,Female,68.0,Two year,Fiber optic,Electronic check,78.96,5259.22,0,0.0,0,No,0,77.3414705882353,0,0,0
+CUST-10108,42.0,Male,37.0,Month-to-month,No,Bank transfer,18.0,672.41,0,1.0,1,Yes,0,18.173243243243242,1,0,0
+CUST-10109,38.0,Male,20.0,One year,Fiber optic,Electronic check,83.27,1548.98,1,2.0,1,Yes,1,77.449,0,1,1
+CUST-10110,18.0,Male,13.0,Month-to-month,No,Credit card,35.22,395.25,2,0.0,1,No,0,30.403846153846153,1,1,0
+CUST-10111,39.0,Male,11.0,One year,DSL,Mailed check,87.15,876.02,1,0.0,0,Yes,0,79.63818181818182,0,1,0
+CUST-10112,40.0,Female,4.0,Month-to-month,DSL,Electronic check,98.83,506.88,1,0.0,1,Yes,0,126.72,1,1,0
+CUST-10113,69.0,Male,22.0,Two year,DSL,Electronic check,100.71,2179.96,2,0.0,0,Yes,0,99.08909090909091,0,1,0
+CUST-10114,37.0,Other,21.0,Two year,Fiber optic,Electronic check,75.63,1684.38,2,0.0,1,No,0,80.20857142857143,0,1,0
+CUST-10115,43.0,Other,46.0,One year,Fiber optic,Mailed check,83.4,3890.77,1,2.5,0,No,0,84.58195652173913,0,1,1
+CUST-10116,39.0,Female,16.0,One year,Fiber optic,Electronic check,50.96,1022.69,0,0.0,1,Yes,0,63.918125,0,0,0
+CUST-10117,25.0,Female,23.0,Two year,Fiber optic,Credit card,70.27,1483.06,1,2.0,1,No,0,64.48086956521739,0,1,1
+CUST-10118,53.0,Male,32.0,One year,DSL,Mailed check,91.23,3032.69,1,1.0,1,Yes,0,94.7715625,0,1,0
+CUST-10119,48.0,Female,37.0,Month-to-month,Fiber optic,Electronic check,123.54,4674.16,0,2.0,0,No,0,126.32864864864864,1,0,1
+CUST-10120,48.0,Female,43.0,One year,Fiber optic,Bank transfer,60.84,2528.52,0,2.5,1,Yes,0,58.80279069767442,0,0,1
+CUST-10121,28.0,Male,30.0,One year,No,Bank transfer,28.97,1874.68,0,1.0,0,Yes,0,62.489333333333335,0,0,0
+CUST-10122,56.0,Female,8.0,Month-to-month,No,Electronic check,41.42,361.61,2,0.0,1,No,0,45.20125,1,1,0
+CUST-10123,40.0,Female,35.0,One year,No,Electronic check,48.16,1665.13,2,0.0,0,Yes,0,47.57514285714286,0,1,0
+CUST-10124,46.0,Female,16.0,Two year,No,Electronic check,24.19,312.89,3,2.5,0,Yes,1,19.555625,0,1,1
+CUST-10125,65.0,Female,58.0,Two year,Fiber optic,Bank transfer,97.33,5559.54125,2,0.0,1,No,0,95.85415948275862,0,1,0
+CUST-10126,27.0,Female,27.0,Month-to-month,Fiber optic,Bank transfer,77.58,2279.14,1,0.0,0,Yes,1,84.41259259259259,1,1,0
+CUST-10127,32.0,Male,31.0,Month-to-month,DSL,Mailed check,69.68,2160.14,0,0.0,0,Yes,0,69.68193548387096,1,0,0
+CUST-10128,40.0,Female,72.0,Two year,DSL,Credit card,82.02,5559.54125,1,0.0,0,Yes,0,77.21585069444444,0,1,0
+CUST-10129,33.0,Female,43.0,Two year,Fiber optic,Credit card,88.14,3718.84,1,1.0,0,No,0,86.4846511627907,0,1,0
+CUST-10130,20.0,Male,34.0,Month-to-month,DSL,Bank transfer,60.4,1983.41,0,0.0,1,No,1,58.33558823529412,1,0,0
+CUST-10131,40.0,Male,24.0,Two year,Fiber optic,Credit card,85.59,2151.54,1,0.0,1,Yes,0,89.6475,0,1,0
+CUST-10132,26.0,Male,9.0,Two year,Fiber optic,Electronic check,86.06,653.08,1,0.0,0,No,0,72.56444444444445,0,1,0
+CUST-10133,45.0,Female,22.0,Month-to-month,DSL,Electronic check,61.86,1323.55,0,2.5,0,Yes,0,60.16136363636363,1,0,1
+CUST-10134,28.0,Other,13.0,One year,DSL,Electronic check,64.31,839.09,0,0.0,0,No,0,64.54538461538462,0,0,0
+CUST-10135,58.0,Male,72.0,Month-to-month,DSL,Electronic check,105.17,5559.54125,2,1.0,0,Yes,1,77.21585069444444,1,1,0
+CUST-10136,30.0,Female,34.0,Month-to-month,Fiber optic,Mailed check,100.34,3395.44,3,0.0,1,Yes,1,99.86588235294118,1,1,0
+CUST-10137,35.0,Male,56.0,Month-to-month,No,Credit card,35.5,2023.62,1,0.0,1,No,0,36.13607142857143,1,1,0
+CUST-10138,49.0,Female,16.0,One year,Fiber optic,Electronic check,103.33,1715.64,2,0.0,0,Yes,1,107.2275,0,1,0
+CUST-10139,24.0,Female,14.0,Month-to-month,Fiber optic,Electronic check,80.66,1195.36,2,0.0,0,Yes,1,85.38285714285713,1,1,0
+CUST-10140,42.0,Female,41.0,Month-to-month,No,Mailed check,67.81,2691.49,2,0.0,0,Yes,1,65.6460975609756,1,1,0
+CUST-10141,55.0,Male,13.0,Month-to-month,No,Credit card,50.13,626.12,2,1.0,1,No,1,48.16307692307692,1,1,0
+CUST-10142,20.0,Male,19.0,Month-to-month,No,Electronic check,39.64,860.69,2,0.0,1,Yes,0,45.29947368421053,1,1,0
+CUST-10143,41.0,Male,72.0,Two year,DSL,Mailed check,79.85,5559.54125,3,1.0,0,Yes,0,77.21585069444444,0,1,0
+CUST-10144,42.0,Male,19.0,Month-to-month,DSL,Electronic check,35.44,549.8,0,0.0,0,Yes,0,28.936842105263157,1,0,0
+CUST-10145,48.0,Female,7.0,Month-to-month,DSL,Electronic check,45.21,348.1,1,1.0,1,Yes,0,49.728571428571435,1,1,0
+CUST-10146,24.0,Female,5.0,One year,Fiber optic,Credit card,61.73,130.61,2,0.0,1,Yes,0,26.122000000000003,0,1,0
+CUST-10147,23.0,Other,6.0,Month-to-month,Fiber optic,Credit card,91.14,551.06,1,1.0,0,No,1,91.84333333333332,1,1,0
+CUST-10148,40.0,Other,58.0,Month-to-month,Fiber optic,Electronic check,126.12,5559.54125,2,2.0,0,No,0,95.85415948275862,1,1,1
+CUST-10149,43.0,Female,17.0,Month-to-month,Fiber optic,Credit card,137.09,2245.22,2,1.0,0,Yes,0,132.07176470588234,1,1,0
+CUST-10150,42.0,Female,72.0,Month-to-month,DSL,Bank transfer,84.04,5559.54125,4,0.0,1,Yes,0,77.21585069444444,1,1,0
+CUST-10151,43.0,Female,68.0,Month-to-month,DSL,Credit card,81.02,5559.54125,1,1.0,0,Yes,0,81.75795955882353,1,1,0
+CUST-10152,31.0,Female,72.0,Month-to-month,Fiber optic,Mailed check,48.38,3344.51,1,1.0,0,Yes,1,46.451527777777784,1,1,0
+CUST-10153,42.0,Male,51.0,Month-to-month,Fiber optic,Mailed check,76.06,3822.11,4,1.0,1,No,0,74.94333333333334,1,1,0
+CUST-10154,43.0,Male,39.0,Two year,DSL,Mailed check,52.67,2107.81,2,1.0,0,Yes,0,54.046410256410255,0,1,0
+CUST-10155,30.0,Male,13.0,Month-to-month,Fiber optic,Bank transfer,74.34,909.33,0,0.0,1,Yes,0,69.94846153846154,1,0,0
+CUST-10156,61.0,Female,26.0,One year,DSL,Electronic check,66.3,1702.56,2,1.0,0,No,1,65.48307692307692,0,1,0
+CUST-10157,45.0,Female,42.0,One year,DSL,Electronic check,59.61,2570.6,0,1.0,0,Yes,0,61.2047619047619,0,0,0
+CUST-10158,25.0,Male,49.0,Month-to-month,DSL,Electronic check,26.46,1334.48,1,2.0,1,No,0,27.234285714285715,1,1,1
+CUST-10159,47.0,Female,10.0,One year,DSL,Bank transfer,86.45,888.51,2,2.0,0,Yes,1,88.851,0,1,1
+CUST-10160,27.0,Female,23.0,Month-to-month,DSL,Electronic check,46.4,1036.68,0,1.0,1,No,0,45.07304347826087,1,0,0
+CUST-10161,48.0,Male,25.0,Two year,Fiber optic,Bank transfer,93.26,2364.81,4,0.0,1,No,0,94.5924,0,1,0
+CUST-10162,53.0,Male,24.0,Month-to-month,DSL,Credit card,115.63,2763.98,3,1.0,0,No,1,115.16583333333334,1,1,0
+CUST-10163,29.0,Female,11.0,Month-to-month,DSL,Electronic check,49.77,588.67,2,1.0,1,No,0,53.51545454545454,1,1,0
+CUST-10164,51.0,Female,72.0,Month-to-month,Fiber optic,Bank transfer,32.33,2283.04,0,1.0,0,Yes,0,31.70888888888889,1,0,0
+CUST-10165,44.0,Female,22.0,Two year,No,Mailed check,35.71,769.19,1,1.0,1,Yes,1,34.96318181818182,0,1,0
+CUST-10166,49.0,Female,12.0,Month-to-month,DSL,Credit card,94.22,1041.54,1,0.0,0,Yes,1,86.795,1,1,0
+CUST-10167,62.0,Female,72.0,One year,DSL,Electronic check,113.08,5559.54125,3,1.0,1,Yes,0,77.21585069444444,0,1,0
+CUST-10168,36.0,Female,68.0,Month-to-month,DSL,Bank transfer,73.91,2847.61,2,0.0,0,Yes,0,41.87661764705882,1,1,0
+CUST-10169,30.0,Female,29.0,One year,No,Credit card,52.93,1434.71,1,0.0,1,Yes,0,49.47275862068965,0,1,0
+CUST-10170,28.0,Female,18.0,Month-to-month,DSL,Credit card,59.76,1098.96,1,1.0,1,Yes,0,61.053333333333335,1,1,0
+CUST-10171,29.0,Male,6.0,Two year,DSL,Bank transfer,67.67,425.17,1,1.0,1,Yes,0,70.86166666666666,0,1,0
+CUST-10172,38.0,Male,37.0,Month-to-month,DSL,Mailed check,128.18,4813.12,1,1.0,0,Yes,0,130.0843243243243,1,1,0
+CUST-10173,43.0,Male,17.0,Month-to-month,DSL,Bank transfer,36.93,589.01,1,0.0,0,No,0,34.64764705882353,1,1,0
+CUST-10174,42.0,Female,26.0,Month-to-month,DSL,Credit card,75.58,2001.8,1,1.0,1,Yes,0,76.99230769230769,1,1,0
+CUST-10175,49.0,Female,72.0,Month-to-month,DSL,Bank transfer,80.29,5559.54125,0,1.0,1,Yes,0,77.21585069444444,1,0,0
+CUST-10176,39.0,Female,16.0,One year,Fiber optic,Electronic check,111.89,1830.27,1,1.0,0,Yes,1,114.391875,0,1,0
+CUST-10177,56.0,Male,36.0,Month-to-month,No,Credit card,44.16,1515.45,1,0.0,1,Yes,0,42.09583333333333,1,1,0
+CUST-10178,36.0,Male,44.0,One year,No,Bank transfer,48.78,2159.76,1,0.0,0,No,0,49.08545454545455,0,1,0
+CUST-10179,72.0,Male,57.0,Month-to-month,Fiber optic,Bank transfer,79.38,4557.43,2,0.0,1,Yes,1,79.95491228070176,1,1,0
+CUST-10180,47.0,Male,24.0,Month-to-month,DSL,Electronic check,75.92,1822.73,2,1.0,0,Yes,0,75.94708333333334,1,1,0
+CUST-10181,29.0,Female,22.0,Month-to-month,Fiber optic,Bank transfer,80.45,1582.12,2,2.5,0,No,1,71.91454545454545,1,1,1
+CUST-10182,26.0,Male,22.0,Month-to-month,Fiber optic,Mailed check,101.67,2251.18,0,0.0,1,Yes,0,102.32636363636362,1,0,0
+CUST-10183,45.0,Male,34.0,One year,DSL,Bank transfer,61.87,2302.71,0,1.0,0,Yes,0,67.72676470588236,0,0,0
+CUST-10184,36.0,Female,66.0,Month-to-month,Fiber optic,Electronic check,96.3,5559.54125,2,0.0,1,Yes,0,84.23547348484848,1,1,0
+CUST-10185,48.0,Male,21.0,Month-to-month,DSL,Bank transfer,69.36,1391.03,1,2.0,1,No,0,66.2395238095238,1,1,1
+CUST-10186,45.0,Female,2.0,Two year,DSL,Credit card,94.77,223.14,1,0.0,0,Yes,1,111.57,0,1,0
+CUST-10187,38.0,Female,47.0,Two year,DSL,Electronic check,68.87,3265.0,1,1.0,0,Yes,0,69.46808510638297,0,1,0
+CUST-10188,29.0,Male,27.0,Month-to-month,Fiber optic,Credit card,48.99,1430.08,1,0.0,1,Yes,1,52.96592592592592,1,1,0
+CUST-10189,21.0,Female,37.0,Month-to-month,Fiber optic,Mailed check,115.76,4169.91,1,1.0,0,Yes,1,112.70027027027027,1,1,0
+CUST-10190,34.0,Female,6.0,One year,DSL,Credit card,50.07,366.24,0,0.0,1,Yes,0,61.04,0,0,0
+CUST-10191,49.0,Female,17.0,Month-to-month,No,Credit card,27.62,522.68,0,0.0,1,Yes,1,30.745882352941173,1,0,0
+CUST-10192,42.0,Male,44.0,Month-to-month,DSL,Bank transfer,56.9,2490.81,1,2.0,1,Yes,0,56.60931818181818,1,1,1
+CUST-10193,24.0,Female,9.0,Month-to-month,Fiber optic,Bank transfer,118.24,1094.64,0,1.0,0,No,0,121.62666666666668,1,0,0
+CUST-10194,41.0,Female,36.0,One year,DSL,Credit card,23.02,921.37,3,1.0,0,No,0,25.593611111111112,0,1,0
+CUST-10195,40.0,Male,25.0,One year,DSL,Mailed check,139.03,3554.26,0,0.0,0,Yes,0,142.1704,0,0,0
+CUST-10196,28.0,Male,14.0,Month-to-month,DSL,Electronic check,93.23,1202.35,1,1.0,0,No,0,85.88214285714285,1,1,0
+CUST-10197,41.0,Other,13.0,Month-to-month,Fiber optic,Bank transfer,92.91,1281.64,0,0.0,0,Yes,0,98.58769230769232,1,0,0
+CUST-10198,40.0,Female,11.0,Month-to-month,DSL,Credit card,68.79,750.87,2,0.0,1,Yes,0,68.2609090909091,1,1,0
+CUST-10199,25.0,Male,27.0,One year,DSL,Bank transfer,76.28,2066.12,0,0.0,0,Yes,0,76.52296296296296,0,0,0
+CUST-10200,43.0,Female,30.0,Month-to-month,No,Credit card,53.46,1610.39,0,0.0,0,No,1,53.67966666666667,1,0,0
+CUST-10201,46.0,Male,20.0,Month-to-month,Fiber optic,Mailed check,102.19,2030.28,1,1.0,0,No,0,101.514,1,1,0
+CUST-10202,52.0,Male,11.0,One year,DSL,Credit card,82.22,1011.67,2,1.0,1,Yes,0,91.97,0,1,0
+CUST-10203,52.0,Male,35.0,Month-to-month,No,Electronic check,43.97,1531.42,1,0.0,0,No,1,43.75485714285715,1,1,0
+CUST-10204,22.0,Male,48.0,One year,Fiber optic,Bank transfer,83.66,3914.92,3,1.0,1,Yes,0,81.56083333333333,0,1,0
+CUST-10205,28.0,Male,40.0,Month-to-month,No,Electronic check,38.67,1511.38,0,2.5,0,No,0,37.7845,1,0,1
+CUST-10206,45.0,Male,72.0,Month-to-month,DSL,Electronic check,65.71,4747.2,3,1.0,1,No,0,65.93333333333334,1,1,0
+CUST-10207,45.0,Female,23.0,Month-to-month,Fiber optic,Mailed check,112.94,2708.25,2,0.0,1,Yes,0,117.75,1,1,0
+CUST-10208,45.0,Male,62.0,One year,Fiber optic,Mailed check,101.06,5559.54125,1,0.0,0,No,0,89.67002016129032,0,1,0
+CUST-10209,72.0,Male,16.0,Two year,DSL,Bank transfer,18.0,211.45,1,0.0,0,Yes,0,13.215625,0,1,0
+CUST-10210,46.0,Female,14.0,Two year,Fiber optic,Mailed check,102.43,1657.69,2,1.0,0,Yes,1,118.40642857142858,0,1,0
+CUST-10211,53.0,Male,29.0,Month-to-month,DSL,Mailed check,74.28,2177.95,1,2.0,0,Yes,0,75.10172413793103,1,1,1
+CUST-10212,50.0,Female,71.0,One year,Fiber optic,Electronic check,87.59,5559.54125,2,0.0,1,Yes,0,78.30339788732395,0,1,0
+CUST-10213,47.0,Male,21.0,Month-to-month,DSL,Mailed check,61.45,1276.8,0,0.0,1,No,0,60.8,1,0,0
+CUST-10214,35.0,Male,6.0,Month-to-month,Fiber optic,Electronic check,112.73,724.38,1,1.0,1,No,1,120.73,1,1,0
+CUST-10215,48.0,Male,47.0,Two year,No,Electronic check,62.85,3029.5,2,1.0,1,Yes,1,64.45744680851064,0,1,0
+CUST-10216,30.0,Male,25.0,Month-to-month,No,Bank transfer,25.0,734.64,0,0.0,0,No,0,29.3856,1,0,0
+CUST-10217,36.0,Male,32.0,Month-to-month,No,Bank transfer,50.96,1725.88,2,0.0,0,No,0,53.93375,1,1,0
+CUST-10218,33.0,Male,14.0,Month-to-month,DSL,Bank transfer,48.62,759.18,2,0.0,1,Yes,1,54.22714285714285,1,1,0
+CUST-10219,40.0,Male,28.0,Month-to-month,Fiber optic,Mailed check,57.65,1585.84,0,0.0,0,No,0,56.637142857142855,1,0,0
+CUST-10220,67.0,Male,7.0,Month-to-month,DSL,Mailed check,56.21,342.01,1,1.0,1,Yes,0,48.85857142857143,1,1,0
+CUST-10221,18.0,Male,72.0,One year,Fiber optic,Credit card,106.97,5559.54125,0,1.0,0,No,0,77.21585069444444,0,0,0
+CUST-10222,47.0,Male,53.0,Month-to-month,Fiber optic,Electronic check,108.97,5559.54125,2,0.0,0,Yes,1,104.89700471698113,1,1,0
+CUST-10223,20.0,Male,27.0,Two year,Fiber optic,Mailed check,99.29,2660.79,0,0.0,1,Yes,0,98.54777777777778,0,0,0
+CUST-10224,33.0,Female,46.0,One year,DSL,Electronic check,85.95,4049.57,0,1.0,0,Yes,0,88.03413043478261,0,0,0
+CUST-10225,52.0,Female,16.0,Month-to-month,DSL,Electronic check,81.36,1432.5,0,1.0,1,No,0,89.53125,1,0,0
+CUST-10226,40.0,Male,51.0,Month-to-month,DSL,Mailed check,55.89,2767.92,0,1.0,1,Yes,0,54.27294117647059,1,0,0
+CUST-10227,26.0,Female,20.0,Month-to-month,Fiber optic,Mailed check,97.5,1874.68,0,1.0,1,Yes,0,93.73400000000001,1,0,0
+CUST-10228,30.0,Female,19.0,One year,Fiber optic,Bank transfer,105.61,1993.96,2,1.0,1,Yes,0,104.94526315789474,0,1,0
+CUST-10229,47.0,Male,12.0,Month-to-month,No,Mailed check,58.59,730.77,1,0.0,1,No,0,60.8975,1,1,0
+CUST-10230,30.0,Female,35.0,One year,Fiber optic,Bank transfer,114.16,3948.39,5,0.0,1,Yes,0,112.81114285714285,0,1,0
+CUST-10231,42.0,Female,27.0,Month-to-month,Fiber optic,Bank transfer,103.58,2918.36,0,1.0,0,Yes,1,108.08740740740741,1,0,0
+CUST-10232,40.0,Male,64.0,One year,Fiber optic,Credit card,95.73,5559.54125,3,1.0,1,Yes,0,86.86783203125,0,1,0
+CUST-10233,31.0,Male,11.0,Month-to-month,DSL,Bank transfer,93.54,1032.49,0,0.0,1,Yes,0,93.86272727272727,1,0,0
+CUST-10234,65.0,Female,35.0,Month-to-month,DSL,Credit card,69.42,2300.47,2,0.0,0,No,0,65.72771428571428,1,1,0
+CUST-10235,47.0,Female,56.0,Two year,Fiber optic,Electronic check,68.6,3723.18,1,2.5,1,No,0,66.48535714285714,0,1,1
+CUST-10236,18.0,Male,30.0,One year,Fiber optic,Electronic check,84.41,2557.59,2,1.0,0,Yes,0,85.253,0,1,0
+CUST-10237,41.0,Male,20.0,Month-to-month,DSL,Electronic check,53.61,880.27,2,0.0,1,Yes,0,44.0135,1,1,0
+CUST-10238,31.0,Male,29.0,Two year,DSL,Bank transfer,55.15,1690.49,0,2.5,1,No,0,58.29275862068965,0,0,1
+CUST-10239,49.0,Female,60.0,Month-to-month,Fiber optic,Credit card,84.82,5074.97,2,0.0,0,Yes,1,84.58283333333334,1,1,0
+CUST-10240,29.0,Female,60.0,Two year,No,Electronic check,24.57,1766.08,2,1.0,1,No,0,29.434666666666665,0,1,0
+CUST-10241,38.0,Male,24.0,One year,Fiber optic,Credit card,81.22,2156.99,1,2.0,1,Yes,0,89.87458333333332,0,1,1
+CUST-10242,45.0,Male,60.0,Month-to-month,Fiber optic,Electronic check,46.34,2764.07,1,1.0,1,No,1,46.06783333333333,1,1,0
+CUST-10243,49.0,Female,26.0,Month-to-month,No,Credit card,46.69,1204.37,0,0.0,1,Yes,0,46.32192307692307,1,0,0
+CUST-10244,25.0,Male,46.0,Month-to-month,Fiber optic,Electronic check,88.03,4138.98,1,0.0,1,Yes,1,89.97782608695651,1,1,0
+CUST-10245,35.0,Male,38.0,Month-to-month,DSL,Electronic check,52.02,2130.05,2,0.0,0,No,0,56.053947368421056,1,1,0
+CUST-10246,33.0,Female,19.0,One year,Fiber optic,Mailed check,102.5,1800.08,2,0.0,1,Yes,0,94.74105263157894,0,1,0
+CUST-10247,31.0,Female,12.0,Month-to-month,Fiber optic,Electronic check,108.63,1142.79,0,0.0,0,Yes,1,95.2325,1,0,0
+CUST-10248,60.0,Female,57.0,Month-to-month,No,Electronic check,18.0,970.02,0,2.0,1,Yes,0,17.017894736842106,1,0,1
+CUST-10249,44.0,Female,67.0,Two year,Fiber optic,Electronic check,71.22,4824.19,0,0.0,1,Yes,0,72.00283582089551,0,0,0
+CUST-10250,40.0,Male,35.0,Two year,No,Credit card,25.08,922.52,0,1.0,0,Yes,0,26.357714285714284,0,0,0
+CUST-10251,50.0,Male,26.0,Month-to-month,Fiber optic,Mailed check,67.32,1846.6,0,0.0,0,Yes,0,71.02307692307691,1,0,0
+CUST-10252,64.0,Female,9.0,Month-to-month,Fiber optic,Electronic check,106.25,848.28,4,0.0,1,Yes,1,94.25333333333333,1,1,0
+CUST-10253,51.0,Male,56.0,Month-to-month,Fiber optic,Electronic check,83.74,4480.99,0,1.0,0,Yes,0,80.01767857142856,1,0,0
+CUST-10254,21.0,Male,32.0,Month-to-month,DSL,Bank transfer,64.18,2130.98,1,1.0,1,No,0,66.593125,1,1,0
+CUST-10255,33.0,Male,21.0,Two year,Fiber optic,Electronic check,43.92,847.78,1,1.0,0,Yes,0,40.37047619047619,0,1,0
+CUST-10256,54.0,Male,47.0,Month-to-month,No,Mailed check,55.98,1874.68,1,1.0,0,Yes,0,39.886808510638296,1,1,0
+CUST-10257,31.0,Male,8.0,One year,Fiber optic,Electronic check,73.91,498.98,2,2.0,1,No,1,62.3725,0,1,1
+CUST-10258,44.0,Male,11.0,Month-to-month,No,Electronic check,43.32,547.91,2,2.5,1,Yes,0,49.809999999999995,1,1,1
+CUST-10259,48.0,Male,15.0,One year,Fiber optic,Bank transfer,94.1,1400.51,1,0.0,1,Yes,1,93.36733333333333,0,1,0
+CUST-10260,28.0,Male,37.0,One year,No,Electronic check,71.93,2620.2,2,0.0,0,Yes,0,70.8162162162162,0,1,0
+CUST-10261,38.0,Female,30.0,Two year,DSL,Mailed check,41.21,1221.96,1,1.0,1,Yes,0,40.732,0,1,0
+CUST-10262,18.0,Female,40.0,Month-to-month,DSL,Bank transfer,18.0,686.65,1,0.0,1,Yes,0,17.166249999999998,1,1,0
+CUST-10263,27.0,Female,54.0,Month-to-month,DSL,Electronic check,74.04,3876.84,5,2.5,1,Yes,0,71.79333333333334,1,1,1
+CUST-10264,36.0,Female,41.0,Month-to-month,DSL,Bank transfer,109.61,4429.69,1,1.0,1,Yes,0,108.04121951219511,1,1,0
+CUST-10265,24.0,Female,72.0,Two year,DSL,Electronic check,97.26,5559.54125,1,0.0,1,Yes,0,77.21585069444444,0,1,0
+CUST-10266,59.0,Male,54.0,Two year,Fiber optic,Credit card,92.61,5029.89,1,0.0,1,Yes,0,93.14611111111111,0,1,0
+CUST-10267,22.0,Female,24.0,One year,Fiber optic,Mailed check,77.18,1867.45,0,0.0,0,Yes,0,77.81041666666667,0,0,0
+CUST-10268,34.0,Female,17.0,One year,No,Credit card,59.76,926.36,0,0.0,1,Yes,0,54.49176470588235,0,0,0
+CUST-10269,41.0,Female,24.0,One year,DSL,Bank transfer,48.58,1149.58,0,1.0,0,No,0,47.899166666666666,0,0,0
+CUST-10270,56.0,Male,42.0,Month-to-month,DSL,Electronic check,80.48,3184.22,2,1.0,1,Yes,0,75.8147619047619,1,1,0
+CUST-10271,22.0,Male,19.0,Two year,DSL,Bank transfer,81.12,1557.34,0,0.0,0,Yes,0,81.96526315789474,0,0,0
+CUST-10272,53.0,Male,43.0,Month-to-month,Fiber optic,Credit card,111.32,4915.36,0,1.0,1,Yes,0,114.31069767441859,1,0,0
+CUST-10273,39.0,Male,40.0,Month-to-month,Fiber optic,Bank transfer,140.0,5467.33,0,1.0,1,Yes,1,136.68325,1,0,0
+CUST-10274,27.0,Female,12.0,Month-to-month,DSL,Credit card,78.63,890.83,0,0.0,0,Yes,0,74.23583333333333,1,0,0
+CUST-10275,45.0,Female,53.0,Month-to-month,Fiber optic,Credit card,76.8,4100.02,1,0.0,0,Yes,0,77.35886792452831,1,1,0
+CUST-10276,41.0,Male,34.0,Month-to-month,Fiber optic,Electronic check,87.44,3085.72,1,2.0,0,No,1,90.75647058823529,1,1,1
+CUST-10277,32.0,Other,72.0,One year,DSL,Electronic check,31.08,2197.42,0,2.5,1,Yes,0,30.519722222222224,0,0,1
+CUST-10278,40.0,Female,26.0,Month-to-month,Fiber optic,Bank transfer,72.72,1828.42,2,1.0,1,No,0,70.32384615384616,1,1,0
+CUST-10279,34.0,Male,21.0,One year,DSL,Mailed check,61.0,1103.8,0,1.0,0,Yes,0,52.561904761904756,0,0,0
+CUST-10280,40.0,Male,11.0,Month-to-month,Fiber optic,Credit card,76.47,850.48,1,0.0,1,Yes,0,77.31636363636363,1,1,0
+CUST-10281,47.0,Male,11.0,Month-to-month,DSL,Credit card,73.35,990.64,0,0.0,0,Yes,1,90.05818181818182,1,0,0
+CUST-10282,58.0,Male,49.0,Month-to-month,Fiber optic,Electronic check,69.91,3450.55,3,2.0,1,Yes,1,70.41938775510205,1,1,1
+CUST-10283,24.0,Male,72.0,Month-to-month,Fiber optic,Electronic check,112.66,5559.54125,1,1.0,1,Yes,0,77.21585069444444,1,1,0
+CUST-10284,65.0,Male,24.0,One year,Fiber optic,Credit card,88.0,2140.99,2,0.0,0,No,0,89.20791666666666,0,1,0
+CUST-10285,18.0,Male,23.0,Month-to-month,Fiber optic,Electronic check,87.8,2018.4,1,1.0,1,Yes,1,87.75652173913043,1,1,0
+CUST-10286,37.0,Male,27.0,One year,Fiber optic,Credit card,80.79,2108.16,2,0.0,0,No,0,78.08,0,1,0
+CUST-10287,46.0,Female,55.0,Month-to-month,Fiber optic,Mailed check,91.41,5101.65,0,1.0,0,No,0,92.75727272727272,1,0,0
+CUST-10288,42.0,Male,12.0,One year,DSL,Bank transfer,88.15,1078.12,1,0.0,0,Yes,1,89.84333333333332,0,1,0
+CUST-10289,32.0,Female,31.0,Two year,Fiber optic,Electronic check,68.92,2138.11,1,1.0,0,Yes,0,68.97129032258064,0,1,0
+CUST-10290,37.0,Male,50.0,One year,DSL,Bank transfer,55.52,2688.22,1,0.0,1,Yes,0,53.764399999999995,0,1,0
+CUST-10291,33.0,Other,37.0,Month-to-month,No,Mailed check,35.32,1424.16,2,0.0,1,Yes,0,38.490810810810814,1,1,0
+CUST-10292,32.0,Male,1.0,Month-to-month,DSL,Bank transfer,40.39,1874.68,1,1.0,1,Yes,0,1874.68,1,1,0
+CUST-10293,49.0,Male,41.0,Month-to-month,Fiber optic,Electronic check,69.98,2819.42,0,2.5,0,Yes,1,68.76634146341463,1,0,1
+CUST-10294,43.0,Female,37.0,One year,DSL,Bank transfer,59.52,2292.4,1,1.0,0,Yes,1,61.95675675675676,0,1,0
+CUST-10295,31.0,Female,62.0,Month-to-month,Fiber optic,Credit card,107.24,1874.68,1,0.0,1,Yes,0,30.23677419354839,1,1,0
+CUST-10296,50.0,Female,71.0,Month-to-month,Fiber optic,Electronic check,93.78,5559.54125,2,0.0,1,No,0,78.30339788732395,1,1,0
+CUST-10297,43.0,Male,60.0,One year,No,Electronic check,46.26,2707.23,0,0.0,0,No,0,45.1205,0,0,0
