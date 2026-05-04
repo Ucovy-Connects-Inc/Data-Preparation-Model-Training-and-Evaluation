@@ -1,0 +1,8 @@
+{
+  "input_rows": 300,
+  "duplicate_rows_before": 2,
+  "missing_values_before": 25,
+  "output_rows": 298,
+  "missing_values_after": 0,
+  "duplicates_after": 0
+}
